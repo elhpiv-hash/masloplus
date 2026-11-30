@@ -6,6 +6,26 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3041",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3041" },
+    thumb: "/gallery/telegram/3041.jpg",
+    title: "⚠️ Mercedes-Benz GL: последствия паленого масла",
+    caption: "⚠️ Mercedes-Benz GL: последствия паленого масла Клиент поменял масло на стороннем СТО и сразу получил проблемы. Залили какой-то шлак, который превратился в кис…",
+    publishedAt: "2026-11-30T11:33:21+00:00",
+    sourceUrl: "https://t.me/masloplus/3041",
+  },
+  {
+    id: "tg-3040",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3040" },
+    thumb: "/gallery/telegram/3040.jpg",
+    title: "«Кто в Масло Плюс не заезжал» - тот хорошего масла не видал",
+    caption: "«Кто в Масло Плюс не заезжал» - тот хорошего масла не видал 📍 Записывайтесь заранее, чтобы мы подготовили идеальный вариант под ваш мотор и забронировали за в…",
+    publishedAt: "2026-11-30T06:50:18+00:00",
+    sourceUrl: "https://t.me/masloplus/3040",
+  },
+  {
     id: "tg-3039",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3039" },
@@ -114,25 +134,5 @@ export const telegramGallery: GalleryVideo[] = [
     caption: "С первым снегом! ❄️ Зима диктует свои правила — и для вас, и для вашего авто. Пока вы наслаждаетесь снегом, доверьте техобслуживание техцентру «Масло Плюс». 🚗…",
     publishedAt: "2026-11-24T15:18:33+00:00",
     sourceUrl: "https://t.me/masloplus/3022",
-  },
-  {
-    id: "tg-3021",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3021" },
-    thumb: "/gallery/telegram/3021.jpg",
-    title: "🔧 Toyota Camry 70: колодки в круг + сайлентблоки",
-    caption: "🔧 Toyota Camry 70: колодки в круг + сайлентблоки Нюанс, о котором стоит знать заранее: чтобы снять рычаг, требуется отодвинуть коробку передач. Без этого рабо…",
-    publishedAt: "2026-11-24T12:01:21+00:00",
-    sourceUrl: "https://t.me/masloplus/3021",
-  },
-  {
-    id: "tg-3018",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3018" },
-    thumb: "/gallery/telegram/3018.jpg",
-    title: "Записаться на вибростенд",
-    caption: "Записаться на вибростенд 📍Точка СЗР Адрес:Университетская 35Г 📞 Телефон: 21-22-88 (звоните, записывайтесь) 📩 Написать нам в Telegram 📝 Записаться на обслуж…",
-    publishedAt: "2026-11-22T09:30:35+00:00",
-    sourceUrl: "https://t.me/masloplus/3018",
   },
 ];
