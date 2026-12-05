@@ -6,6 +6,16 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3054",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3054" },
+    thumb: "/gallery/telegram/3054.jpg",
+    title: "📍Сервис Богданка-обновление🤩",
+    caption: "📍Сервис Богданка-обновление🤩",
+    publishedAt: "2026-12-05T12:15:11+00:00",
+    sourceUrl: "https://t.me/masloplus/3054",
+  },
+  {
     id: "tg-3053",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3053" },
