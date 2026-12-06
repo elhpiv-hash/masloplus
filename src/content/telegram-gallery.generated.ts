@@ -6,6 +6,16 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3055",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3055" },
+    thumb: "/gallery/telegram/3055.jpg",
+    title: "Chery Tiggo 7 Pro, пробег 88 000 км. Жалоба клиента: плохой обдув тёплым воздух…",
+    caption: "Chery Tiggo 7 Pro, пробег 88 000 км. Жалоба клиента: плохой обдув тёплым воздухом, печка дует слабо. 🌡️ Промыли радиатор печки — проблему устранили. Обдув вос…",
+    publishedAt: "2026-12-06T06:45:25+00:00",
+    sourceUrl: "https://t.me/masloplus/3055",
+  },
+  {
     id: "tg-3054",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3054" },
@@ -144,25 +154,5 @@ export const telegramGallery: GalleryVideo[] = [
     caption: "Работаем 7/7, в выходные — с 9:00 до 17:00. 🕘 📍 ул. Б. Хмельницкого, 73 — 386-383 📍 ул. Л. Комсомола, 29 — 24-24-11 📍 Университетская, 35А — 21-22-88 Обращ…",
     publishedAt: "2026-11-28T07:36:53+00:00",
     sourceUrl: "https://t.me/masloplus/3039",
-  },
-  {
-    id: "tg-3036",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3036" },
-    thumb: "/gallery/telegram/3036.jpg",
-    title: "Замена масла в роботе Faw Besturn T77 на 55 000 км — работа с нюансами ⚙️",
-    caption: "Замена масла в роботе Faw Besturn T77 на 55 000 км — работа с нюансами ⚙️ Доступ к агрегату перекрыт: снимать приходится аккумулятор, воздуховод и подушку. Тру…",
-    publishedAt: "2026-11-27T11:57:29+00:00",
-    sourceUrl: "https://t.me/masloplus/3036",
-  },
-  {
-    id: "tg-3035",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3035" },
-    thumb: "/gallery/telegram/3035.jpg",
-    title: "🛢 Поставка: Motul 8100 X-Clean C3.",
-    caption: "🛢 Поставка: Motul 8100 X-Clean C3. Допуски: — BMW LL-04 — MB 229.51 — Porsche C30 — VW 504 00 / 507 00 Класс C3 — среднезольное, под DPF и прямой впрыск. На п…",
-    publishedAt: "2026-11-27T08:20:45+00:00",
-    sourceUrl: "https://t.me/masloplus/3035",
   },
 ];
