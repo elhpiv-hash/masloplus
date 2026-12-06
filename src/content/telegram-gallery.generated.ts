@@ -6,6 +6,26 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3060",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3060" },
+    thumb: "/gallery/telegram/3060.jpg",
+    title: "Спасибо , что доверяете нам👨‍🔧💔🚙",
+    caption: "Спасибо , что доверяете нам👨‍🔧💔🚙",
+    publishedAt: "2026-12-06T09:57:45+00:00",
+    sourceUrl: "https://t.me/masloplus/3060",
+  },
+  {
+    id: "tg-3059",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3059" },
+    thumb: "/gallery/telegram/3059.jpg",
+    title: "🚗 По многочисленным запросам завезли любимое корейское масло",
+    caption: "🚗 По многочисленным запросам завезли любимое корейское масло ZIC X9 FE 5W‑30 для Ford и Renault. Спецификации и OEM‑допуски: — API SP — ACEA A5/B5 — Ford WSS‑…",
+    publishedAt: "2026-12-06T08:07:34+00:00",
+    sourceUrl: "https://t.me/masloplus/3059",
+  },
+  {
     id: "tg-3055",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3055" },
@@ -134,25 +154,5 @@ export const telegramGallery: GalleryVideo[] = [
     caption: "⚠️ Mercedes-Benz GL: последствия паленого масла Клиент поменял масло на стороннем СТО и сразу получил проблемы. Залили какой-то шлак, который превратился в кис…",
     publishedAt: "2026-11-30T11:33:21+00:00",
     sourceUrl: "https://t.me/masloplus/3041",
-  },
-  {
-    id: "tg-3040",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3040" },
-    thumb: "/gallery/telegram/3040.jpg",
-    title: "«Кто в Масло Плюс не заезжал» - тот хорошего масла не видал",
-    caption: "«Кто в Масло Плюс не заезжал» - тот хорошего масла не видал 📍 Записывайтесь заранее, чтобы мы подготовили идеальный вариант под ваш мотор и забронировали за в…",
-    publishedAt: "2026-11-30T06:50:18+00:00",
-    sourceUrl: "https://t.me/masloplus/3040",
-  },
-  {
-    id: "tg-3039",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3039" },
-    thumb: "/gallery/telegram/3039.jpg",
-    title: "Работаем 7/7, в выходные — с 9:00 до 17:00. 🕘",
-    caption: "Работаем 7/7, в выходные — с 9:00 до 17:00. 🕘 📍 ул. Б. Хмельницкого, 73 — 386-383 📍 ул. Л. Комсомола, 29 — 24-24-11 📍 Университетская, 35А — 21-22-88 Обращ…",
-    publishedAt: "2026-11-28T07:36:53+00:00",
-    sourceUrl: "https://t.me/masloplus/3039",
   },
 ];
