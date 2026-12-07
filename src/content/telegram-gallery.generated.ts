@@ -6,6 +6,16 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3061",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3061" },
+    thumb: "/gallery/telegram/3061.jpg",
+    title: "Доброе утро понедельника! ☀️",
+    caption: "Доброе утро понедельника! ☀️ 📌 Наши адреса — выбирайте удобный: 📍 ул. Б. Хмельницкого, 73 — 386-383 📍 ул. Л. Комсомола, 29 — 24-24-11 📍 Университетская, 35…",
+    publishedAt: "2026-12-07T07:03:11+00:00",
+    sourceUrl: "https://t.me/masloplus/3061",
+  },
+  {
     id: "tg-3060",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3060" },
