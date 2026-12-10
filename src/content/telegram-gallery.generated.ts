@@ -6,6 +6,16 @@ import type { GalleryVideo } from "@/types/gallery";
 /** Последние видео из Telegram-канала, свежие — сверху. */
 export const telegramGallery: GalleryVideo[] = [
   {
+    id: "tg-3072",
+    type: "video",
+    video: { provider: "telegram", channel: "masloplus", id: "3072" },
+    thumb: "/gallery/telegram/3072.jpg",
+    title: "📍Точка Богданка 🎄",
+    caption: "📍Точка Богданка 🎄 📍 Адрес: ул. Богдана Хмельницкого, 73 📞 Телефон: 386-383 (звоните, записывайтесь) 📩 Написать нам в Telegram 📝 Записаться на обслуживание",
+    publishedAt: "2026-12-09T14:51:54+00:00",
+    sourceUrl: "https://t.me/masloplus/3072",
+  },
+  {
     id: "tg-3069",
     type: "video",
     video: { provider: "telegram", channel: "masloplus", id: "3069" },
@@ -144,15 +154,5 @@ export const telegramGallery: GalleryVideo[] = [
     caption: "🛢️ Новое поступление масла Подберём под ваш двигатель с учётом пробега и заводских допусков. Замена — сразу на месте, без ожидания.",
     publishedAt: "2026-12-05T07:17:21+00:00",
     sourceUrl: "https://t.me/masloplus/3052",
-  },
-  {
-    id: "tg-3051",
-    type: "video",
-    video: { provider: "telegram", channel: "masloplus", id: "3051" },
-    thumb: "/gallery/telegram/3051.jpg",
-    title: "📌 Наши адреса — выбирайте удобный:",
-    caption: "📌 Наши адреса — выбирайте удобный: 📍 ул. Б. Хмельницкого, 73 — 386-383 📍 ул. Л. Комсомола, 29 — 24-24-11 📍 Университетская, 35Г — 21-22-88 🕘 График работы…",
-    publishedAt: "2026-12-05T06:49:04+00:00",
-    sourceUrl: "https://t.me/masloplus/3051",
   },
 ];
